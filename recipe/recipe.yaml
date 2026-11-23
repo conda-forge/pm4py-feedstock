@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.7.23.13"
+  version: "2.7.23.14"
 
 package:
   name: pm4py
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pm4py/pm4py-${{ version }}.tar.gz
-  sha256: 10f36a6f4a8470604ce81a1e25a6242f30036290ebd5661160fb222438b9f0ee
+  sha256: 0a091eb668e53799d5858bb15040824546f703aa4612f7e92ba166caed80a6e1
 
 build:
   number: 0
